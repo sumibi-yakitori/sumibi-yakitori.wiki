@@ -1,5 +1,3 @@
-# HID handbook
-
 ## Replacing HID switches
 
 The circuits to which switches are soldered are likely to be through-holes.
